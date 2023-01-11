@@ -4,3 +4,8 @@ I want to investigate this as it's written in my first Language JavaScript and i
 [Read more](https://codeincomplete.com/articles/bin-packing/)
 
 ---
+
+### Big brain stuff
+This paper Krishnendra Shekhawat seems to be a bit closer to the problem I am solving, merging A* and bin packing whilst ensuring corridors connect and go somewhere seems really hard, so this might be a better read.
+
+[Read more](https://www.sciencedirect.com/science/article/pii/S2095263514000375) 
