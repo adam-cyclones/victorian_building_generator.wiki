@@ -1,6 +1,7 @@
 1. First, you will need to parse the CSV data and store it in a data structure that is easy to work with. You can use the pandas library to read the CSV file and store it in a DataFrame.
 
-2. ```py
+2.
+```py
 # The algorithm starts by generating the outer shape of the house based on the building aspect ratio. You can use the random module to
 # generate a random aspect ratio, and then use the numpy library to create the outer shape of the house based on the aspect ratio.
 
